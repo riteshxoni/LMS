@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LMS | Student Delete</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" >
+  </head>
+  <body>
+    <!-- NavBar -->
+     <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="./LibrarianFrofile.html">LMS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Features</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Pricing</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Manage Students
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="./studentRegister.html">Register Student</a></li>
+                    <li><a class="dropdown-item" href="./viewStudents.html">View Students</a></li>
+                </ul>
+                </li>
+            </ul>
+            </div>
+        </div>
+        </nav>
+    <div class="container my-3">
+    <h1>Delete Student</h1>
+    <form action="" method="" class="border rounded p-3">
+    <label class="form-label">Student Photo        </label><input type="file"           name="Photo" class="form-control mb-3">
+    <label class="form-label">Student Name        </label><input type="text"            name="Name" class="form-control mb-3">
+    <label class="form-label">Student RollNo     </label><input type="number"             name="RollNo" class="form-control mb-3" readonly>
+    <label class="form-label">Student Email       </label><input type="email"            name="Email" class="form-control mb-3">
+    <label class="form-label">Student Phone    </label><input type="text"               name="Phone" class="form-control mb-3">
+    <label class="form-label">Student Address         </label><textarea name="Address" class="form-control mb-3" rows="5"></textarea>
+    <label class="form-label">Student Department        </label><input type="text"      name="Department" class="form-control mb-3">
+    <label class="form-label">Student Course     </label><input type="text"             name="Course" class="form-control mb-3">
+    <label class="form-label">Student Year     </label><input type="text"               name="Year" class="form-control mb-3">
+    <label class="form-label">Student RegistrationDate    </label><input type="datetime-local"    name="RegistrationDate" class="form-control mb-3" readonly>
+    <label class="form-label me-3">Student Status    </label>Active <input type="radio" name="Status" value="Active" class="form-check-input"> Inactive <input type="radio" name="Status" value="Inactive" class="form-check-input"><br>
+    <label class="form-label">Student Username    </label><input type="text"            name="Username" class="form-control mb-3" readonly>
+    <label class="form-label">Student Password    </label><input type="password"            name="Password" class="form-control mb-3">
+    <button type="submit" class="btn btn-secondary">Delete Student</button>
+    </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" ></script>
+  </body>
+</html>

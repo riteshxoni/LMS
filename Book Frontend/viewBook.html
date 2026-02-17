@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LMS | View Book</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" >
+  </head>
+  <body>
+    <!-- NavBar -->
+     <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="./LibrarianFrofile.html">LMS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Features</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Pricing</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Manage Books
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="./addBook.html">Add Book</a></li>
+                    <li><a class="dropdown-item" href="./viewBooks.html">View Books</a></li>
+                </ul>
+                </li>
+            </ul>
+            </div>
+        </div>
+        </nav>
+    <div class="container">
+    <div class="row p-4">
+        <div class="col-12 col-lg-6 mb-3 border">
+            <div class="d-flex justify-content-center">
+                <img src="./images/book.png" style="width: 70%;">
+            </div>
+        </div>
+        <div class="col-12 col-lg-6">
+            <div class="h2">Title</div>
+            <div class="fs-6">Author</div>
+            <div class="fs-6">Available</div>
+            <div class="fs-6">Quantity</div>
+            <div class="h5 mt-2">Description : </div>
+            <div class="fs-6" style="text-justify: auto;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo temporibus eaque distinctio iure ratione. Unde a recusandae consectetur nobis excepturi ad illum! Fugit enim iste consectetur vero unde harum tempora!</div>
+            <div class="h5 mt-2">Specifications : </div>
+            <div class="fs-6">Publisher</div>
+            <div class="fs-6">ISBN</div>
+            <div class="fs-6">Category</div>
+            <div class="fs-6">Language</div>
+            <div class="fs-6">AddedDate</div>
+            <a href="./updateBook.html" class="btn btn-warning my-3 text-white me-3">Update Book</a>
+            <a href="./deleteBook.html" class="btn btn-danger my-3">Delete Book</a>
+        </div>
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" ></script>
+  </body>
+</html>

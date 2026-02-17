@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LMS | Add a Book</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" >
+  </head>
+  <body>
+    <!-- NavBar -->
+     <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="./LibrarianFrofile.html">LMS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Features</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Pricing</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Manage Books
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="./addBook.html">Add Book</a></li>
+                    <li><a class="dropdown-item" href="./viewBooks.html">View Books</a></li>
+                </ul>
+                </li>
+            </ul>
+            </div>
+        </div>
+        </nav>
+    <div class="container my-3">
+    <h1>Add a Book</h1>
+    <form action="" method="" class="border rounded p-3">
+    <label class="form-label">Book Cover        </label><input type="file" name="cover"     class="form-control mb-3">
+    <label class="form-label">Book Title        </label><input type="text" name="Title"     class="form-control mb-3">
+    <label class="form-label">Book Author       </label><input type="text" name="Author"    class="form-control mb-3">
+    <label class="form-label">Book Publisher    </label><input type="text" name="Publisher" class="form-control mb-3">
+    <label class="form-label">Book ISBN         </label><input type="text" name="ISBN"      class="form-control mb-3">
+    <label class="form-label">Book Price        </label><input type="text" name="Price"     class="form-control mb-3">
+    <label class="form-label">Book Quantity     </label><input type="text" name="Quantity"  class="form-control mb-3">
+    <label class="form-label">Book Category     </label><input type="text" name="Category"  class="form-control mb-3">
+    <label class="form-label">Book Language     </label><input type="text" name="Language"  class="form-control mb-3">
+    <label class="form-label">Book AddedDate    </label><input type="text" name="AddedDate" class="form-control mb-3">
+    <label class="form-label">Book Available    </label><input type="text" name="Available" class="form-control mb-3">
+    <label class="form-label">Book Description  </label><textarea name="Description" class="form-control mb-3" rows="5"></textarea>
+    <button type="submit" class="btn btn-secondary">Add Book</button>
+    </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" ></script>
+  </body>
+</html>
